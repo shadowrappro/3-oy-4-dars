@@ -9,7 +9,7 @@ import {
     animalInfoD, animalInfoE, animalInfoA,
     sayHelloD, sayHelloE, sayHelloA,
     printNamesD, printNamesE, printNamesA
-} from './functios.js';
+} from './functios.mjs';
 
 // 1-masala
 showAgeD(20);
